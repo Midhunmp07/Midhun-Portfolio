@@ -17,7 +17,9 @@ new Typed("#typing",{
     strings:[
         "Frontend Developer",
         "React Developer",
-        "Continuous Learner"
+        "Continuous Learner",
+        "Responsive Web Designer",
+        "Aspiring Full Stack Developer"
     ],
 
     typeSpeed:70,
